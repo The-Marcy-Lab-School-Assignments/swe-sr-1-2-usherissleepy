@@ -18,6 +18,7 @@ git push                # push the new commit to the remote repo
 ## Prompt
 
 You are building an app and have to store data about user profiles. Each user profile is represented by an Object with an `id`, `username` and `password`. Below you will find two ways of grouping together these user objects, an array of objects and an object of objects:
+
 ```js
 const usersArray = [
   {
@@ -60,4 +61,4 @@ Compare and contrast these two options. Which would _you_ choose and why? What a
 
 ### Response
 
-Add your response here...
+An array of objects is good for iterating, filtering, and sorting users, but it’s slower to find a specific user because you must loop through the array. An object of objects allows faster lookups by username or id using a key. However, objects are less convenient when you need ordering or array methods. I would choose an object of objects if the app frequently looks up users. I would choose an array if I need to display or process all users often. Each option trades off lookup speed versus iteration flexibility.
