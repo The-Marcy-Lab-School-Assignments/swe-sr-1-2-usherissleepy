@@ -61,4 +61,4 @@ Compare and contrast these two options. Which would _you_ choose and why? What a
 
 ### Response
 
-An array of objects is good for iterating, filtering, and sorting users, but it’s slower to find a specific user because you must loop through the array. An object of objects allows faster lookups by username or id using a key. However, objects are less convenient when you need ordering or array methods. I would choose an object of objects if the app frequently looks up users. I would choose an array if I need to display or process all users often. Each option trades off lookup speed versus iteration flexibility.
+An array of objects is good for iterating, filtering, and sorting users, but it’s slower to find a specific user because you must loop through the array. An object of objects allows faster lookups by username or id using a key. However, objects are less convenient when you need ordering or array methods. I would choose an object of objects if the app frequently looks up users. I would choose an array if I would need to display or process all users often. Each option trades off lookup speed versus iteration flexibility.
